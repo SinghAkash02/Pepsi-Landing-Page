@@ -1,0 +1,62 @@
+<html>
+
+<head>
+    <title>Pepsi Landing Page</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="logo-32.png">
+    <link rel="stylesheet" href="Mypepsi.css">
+</head>
+
+<body>
+    <section class="sec">
+        <header>
+            <a href="#"><img src="logo.png" class="logo"></a>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Prodcuts</a></li>
+                <li><a href="#">What's New</a></li>
+                <li><a href="#">Newsletter</a></li>
+                <li><a href="#">Conatct</a></li>
+            </ul>
+        </header>
+        <div class="content">
+            <div class="textbox">
+                <h2>That's What<br><span>I Like</span></h2>
+                <br>
+                <p>In 1965, Donald Kendall, the CEO of Pepsi-Cola, and Herman Lay, the CEO of Frito-Lay, recognized what
+                    they called “a marriage made in heaven,” a single company delivering perfectly-salty snacks served
+                    alongside the best cola on earth. Their vision led to what quickly became one of the world's leading
+                    food and beverage companies: PepsiCo.
+
+                    PepsiCo's product portfolio includes a wide range of enjoyable foods and beverages, including 23
+                    brands that generate more than $1 billion each in estimated annual retail sales.</p>
+                <a href="#">View All Product</a>
+            </div>
+            <div class="imgBox">
+                <img src="pepsi001.png" class="pepsi">
+            </div>
+        </div>
+        <ul class="thumb">
+            <li><img src="pepsi001.png" onclick="imgSlider('pepsi001.png');changeBg('#0062be')"></li>
+            <li><img src="pepsi002.png" onclick="imgSlider('pepsi002.png');changeBg('#e60c2c')"></li>
+            <li><img src="pepsi003.png" onclick="imgSlider('pepsi003.png');changeBg('#1e1e1e')"></li>
+        </ul>
+        <ul class="sci">
+            <li><img src="facebook.png"></li>
+            <li><img src="twitter.png"></li>
+            <li><img src="instagram.png"></li>
+        </ul>
+    </section>
+    <script>
+        function imgSlider(anything) {
+            document.querySelector('.pepsi').src = anything;
+
+        }
+        function changeBg(color) {
+            const sec = document.querySelector('.sec');
+            sec.style.background = color;
+        }
+    </script>
+</body>
+
+</html>
